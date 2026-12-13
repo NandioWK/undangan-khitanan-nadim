@@ -128,7 +128,7 @@ export default function ClosingSection({ isOpen }) {
   return (
     <footer
       ref={sectionRef}
-      className="stage-3d bg-watercolor-paper relative z-10 overflow-hidden pt-12 pb-40 text-center"
+      className="stage-3d bg-watercolor-paper relative z-10 overflow-hidden pt-12 pb-48 text-center"
     >
       <img
         src="/art/backdrop-gunung-salak.jpg"
@@ -205,6 +205,18 @@ export default function ClosingSection({ isOpen }) {
           <p className="closing-reveal mt-0.5 text-[11px] text-[#6B8189]">
             (Alm. Bapak Ade Maftuh)
           </p>
+
+          {/* Turut Mengundang */}
+          <div className="closing-reveal mt-6 w-full max-w-[272px] rounded-2xl border border-[#C29642]/35 bg-[#FAF7F0]/86 px-5 py-3.5 shadow-[0_8px_22px_rgba(38,62,70,0.08)] backdrop-blur-sm">
+            <p className="font-editorial text-[13px] font-semibold tracking-[0.14em] text-[#B68936] uppercase">
+              Turut Mengundang
+            </p>
+            <div className="mx-auto my-2 h-px w-12 bg-gradient-to-r from-transparent via-[#C29642]/60 to-transparent" />
+            <ol className="space-y-1 text-center text-[12px] font-medium leading-[1.55] text-[#2B4954]">
+              <li>1. Bp. Abu Bakar Hasanah (Kakek)</li>
+              <li>2. Bp. Hasanudin (Kakek)</li>
+            </ol>
+          </div>
         </div>
       </div>
     </footer>
